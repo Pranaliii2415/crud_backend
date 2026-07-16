@@ -22,5 +22,5 @@ sequelize.authenticate()
 
 module.exports = sequelize;
 
-    module.DB_URL("dotenv.");config();
+    
     
