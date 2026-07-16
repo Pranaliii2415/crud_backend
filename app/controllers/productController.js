@@ -150,5 +150,6 @@ exports.deleteProduct = async (req, res) => {
         res.status(500).json(err);
 
     }
-
 };
+
+// res.json({message: "\product deleted successfully!!"})
